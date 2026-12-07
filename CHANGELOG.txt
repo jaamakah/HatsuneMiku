@@ -1,0 +1,46 @@
+HATSUNE MIKU UI UPDATE — 2026-12-04
+- Replaced the previous app identity with Hatsune Miku.
+- Rebuilt the main shell into a NexaAi-inspired sidebar + topbar dashboard.
+- Added the transparent Hatsune Miku full-body character asset and state-aware floating animation.
+- Recolored the app and Dynamic Island to charcoal / turquoise / neon cyan.
+- Preserved the existing chat, Gemini Live, Screen Vision, local Shelf, Knowledge Base, stats, timer, apps, and settings flows.
+
+Tsuki Local AI 2027 Update
+2026-11-20 — Adaptive Reasoning and Voice Corrections
+- Removed the forced `/no_think` suffix and the global `think: false` setting that prevented Qwen from using internal reasoning.
+- Added request-complexity routing: complex analysis/code/debugging requests enable internal reasoning with a larger generation budget; simple turns retain streaming; fast voice turns keep the low-latency path.
+- Buffered complex reasoning turns so internal reasoning is not emitted through the live token callback.
+- Updated the English Piper model to the explicitly named HFC Female voice.
+- Prefer an installed female Arabic Windows voice when available; the bundled Jordanian Piper voice remains Kareem and is not described as female.
+- Replaced the RAG connectivity script's undeclared `requests` dependency with Python's standard library.
+- Updated a stale launch test to match the current safe behavior: unknown app names are reported as not installed rather than silently converted into a web search.
+- Added regression tests for adaptive reasoning, non-leaking buffered responses, and fast voice behavior.
+
+- Reduced compact Dynamic Island dimensions and pinned it to the very top center.
+- Replaced blocking styled settings notices with non-modal floating notices.
+- Improved island voice transcription status and error routing so island-started conversations remain in the island.
+- Updated Ollama timeout guidance for qwen3.5:4b.
+
+2026-11-20 — Local Knowledge Base (RAG)
+- Added a Knowledge Base page to add, inspect, and remove locally indexed reference files.
+- Added Ollama embedding generation with embeddinggemma and persistent ChromaDB storage.
+- Connected semantic retrieval to Tsuki chat and instructed responses to cite retrieved file/section sources.
+- Added larger document extraction for indexing while preserving the existing one-time attachment context limit.
+- Disabled Chroma anonymized product telemetry in the local client and environment.
+- Added focused Knowledge Base utility and mocked storage-flow tests.
+
+
+2026-11-20 — User-selected Folder Indexing
+- Added explicit folder selection to the Knowledge page.
+- Added recursive local indexing for supported document/text formats.
+- Added incremental sync using file modification time and size; unchanged files are skipped.
+- Added five-minute background sync while Tsuki is running.
+- Added conservative exclusions for hidden files, common system/development/cache folders, credential-like filenames, symlinks, and files above 24 MB.
+- Added per-sync candidate/file safety limits; removed folders stop future scans but previously indexed sources remain until explicitly removed.
+
+
+2026-11-20 — Cross-Document Intelligence
+- Added a second retrieval hop that links semantically relevant passages to other indexed files through exact shared identifiers, names, email addresses, and full dates.
+- Added direct-match and cross-file-link labels while preserving filename/section citations.
+- Added safeguards so shared text anchors are not treated as proof of a broader relationship; conflicting source details must remain visible.
+- Kept the original semantic RAG path as a fallback if cross-file lookup is unavailable.

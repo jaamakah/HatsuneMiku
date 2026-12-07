@@ -1,0 +1,90 @@
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.spec
+
+# Build files
+build/
+dist/
+Output/
+installer/
+
+# Secrets and API keys
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Local user data
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+data/
+userdata/
+user_data/
+logs/
+
+# Personal configuration
+config.local.py
+settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Old development documentation
+ACTION_BROKER_UPDATE_AR.md
+BILINGUAL_VOICE_FIX_README_AR.txt
+BUILD_FIX_AR.txt
+CHANGELOG_SESSION_UI_UPDATE.txt
+CHROME_AND_CHAT_MANAGEMENT_UPDATE_AR.md
+DESKTOP_CONTROL_UPDATE_AR.txt
+FIX4_README_AR.txt
+HANDOFF.md
+HATSUNE_MIKU*.txt
+INSTALL*.txt
+LIVE_SCREEN_SHARE_FIX_AR.txt
+MAIN_PY_QICON_FIX_AR.txt
+OPEN_WITH_EXISTING_VENV_AR.txt
+OVERLAY_INSTALL*.txt
+PROFILE_GUIDE_AR.md
+README_AR*
+READ_ME_AR.txt
+RELEASE_REPORT_AR.md
+SCREEN_SHARE_RELIABILITY_FIX_AR.txt
+START_HERE_AR.txt
+TSUKI*.txt
+TSUKI*.md
+UI_UPDATE_AR.md
+UPDATE_*.md
+UPDATE_*.txt
+UPDATE_RIAS_COMPLETE_AR.txt
+VIDEO_PROMPT_HATSUNE_MIKU_EN.txt
+VOICE_LIVE_FIX_AR.txt
+install_voice_model_instructions.txt
+# Private and unreviewed images
+contact.png
+rias_screen_test.png
+design_references/
+CODE_REVIEW.md
+
+# Legacy scripts
+build_exe.bat
+diagnose_tsuki.bat
+diagnose_tsuki.py
+download_neural_voices.py
+install_neural_voice.bat
+
+# Excluded legacy files
+/ai_desktop_hub/assets/tsuki_logo.png
+/ai_desktop_hub/services/ollama_client.py
+/knowledge_pack/09_TSUKI_OPERATIONS.md
+/run_fast.bat
+/tests/test_ollama_client_regressions.py

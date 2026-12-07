@@ -1,0 +1,76 @@
+{
+  "pack": "Tsuki Knowledge Starter Pack",
+  "version": "1.0",
+  "language": [
+    "ar",
+    "en"
+  ],
+  "type": "RAG reference corpus; not model fine-tuning",
+  "files": [
+    {
+      "path": "IMPORT_KNOWLEDGE_PACK.bat",
+      "bytes": 1015,
+      "sha256": "a781093778e0b9f56dee8d87a49f94381ef4a193ebdc99da820f40d9530cd3d7"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 1419,
+      "sha256": "781259d5db08d1f986d3a52fbdd10be2ba25c84a41101a8f23e99f5c9467947e"
+    },
+    {
+      "path": "import_knowledge_pack.py",
+      "bytes": 1924,
+      "sha256": "7112d51f52e978d947e0b2b75f24f297c49a73b940289e291296d90b93b2fdd6"
+    },
+    {
+      "path": "knowledge_pack/00_START_HERE_AR.md",
+      "bytes": 3785,
+      "sha256": "87cd65714f77f0a59bbd6cec77b1e0d6c529100122497a0075a18025859e37d4"
+    },
+    {
+      "path": "knowledge_pack/01_WINDOWS_PC.md",
+      "bytes": 4003,
+      "sha256": "ddc96a67406c1ec4dd1ebbec364b90116174754e0a44857239f56370352e3d93"
+    },
+    {
+      "path": "knowledge_pack/02_TROUBLESHOOTING.md",
+      "bytes": 4532,
+      "sha256": "d1dc4a5e95b27ad0e8a2c58cbda507e8773c5019ee2cc8bfdeaf4e0877980a7b"
+    },
+    {
+      "path": "knowledge_pack/03_PROGRAMMING.md",
+      "bytes": 4407,
+      "sha256": "81e10fd590b7382ebf46f264bfb5b78708ce212a0a3a7035eaae0b25ec604ee4"
+    },
+    {
+      "path": "knowledge_pack/04_NETWORKING.md",
+      "bytes": 3346,
+      "sha256": "cb5d7217a2774e00994157830a19eaa263c4450bd5bf46047ce67c81d52a658b"
+    },
+    {
+      "path": "knowledge_pack/05_AI_LLM_RAG.md",
+      "bytes": 5039,
+      "sha256": "15f622b239ea9099dbe1fdf832e7c4dccc4d737e845b7772246cf17c1f5063dc"
+    },
+    {
+      "path": "knowledge_pack/06_VOICE_AUDIO.md",
+      "bytes": 3641,
+      "sha256": "bb84f7c75d728a50522dcf6799fa014cc1da8ce49d5f1fb7ee243a3e3ec49b29"
+    },
+    {
+      "path": "knowledge_pack/07_CYBERSECURITY_DEFENSIVE.md",
+      "bytes": 3192,
+      "sha256": "427ad195b1c7494405845d5c7205f874343f38fe26747aa9eccc4665d029c97d"
+    },
+    {
+      "path": "knowledge_pack/08_PC_HARDWARE.md",
+      "bytes": 3238,
+      "sha256": "782beae597b242aa3bec1a20805fd4986c6da78ec8ebc095b32b9a2364e6de58"
+    },
+    {
+      "path": "knowledge_pack/09_TSUKI_OPERATIONS.md",
+      "bytes": 4253,
+      "sha256": "9da292ab8d88a42a4ae7dff4d36ea6cf43df946416e316754f4e94a7cb98d9b6"
+    }
+  ]
+}
